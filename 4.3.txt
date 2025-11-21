@@ -1,0 +1,101 @@
+OFRI AND ELLA
+</head>
+<body>
+    profile-card { /*task1*/
+    width: 300px;
+    height: 300px;
+    border: 5px solid black;
+    border-radius: 50%;
+    background-image: url("download.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    box-shadow: 15px 15px 5px gray;
+    text-align: center;
+    margin: auto;
+    }
+
+    .profile-stats{
+    text-align:center;
+    }
+
+    .custom-ntn{ /*task 2*/
+    width:500px;
+    height:40px;
+    border-color:black;
+    background-color:white;
+    border-radius:10px;
+    }
+
+    button:hover{
+    background-color: gray;
+
+    }
+
+    .banner { /*task 3*/
+    background-image: url("images.jpg");
+    height: 200px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    }
+
+    .text {
+    background: rgb(209 241 246 / 40%);
+    padding: 5px;
+    text-align: center;
+    }
+
+    .box{ /*task 4*/
+    width:300px;
+    height:100px;
+    background-color: #f9f9f9;
+    border: 2px dashed gray;
+    }
+
+    .avatar { /*task 5*/
+    width: 100px;
+    height: 100px;
+    background-image: url("download.jpg");
+    border-radius: 50%;
+    background-size: cover;
+    background-position: center;
+    }
+
+    .card { /*task 6*/
+    width: 320px;
+    padding:20px;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    background-color: white;
+    }
+
+    .txt{
+    font-size:1.6rem;
+    }
+
+    .bnr { /*task7*/
+    height: 300px;
+    background-image: url("images.jpg");
+    background-size: cover;
+    background-position: center;
+    }
+
+    .description{
+    text-align:center;
+    color:white;
+    }
+
+    .btn {
+    background-image: url("download.jpg");
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    background-size: cover;
+    }
+
+    .katoov{
+    color:white;
+    }
+</body>
+</html>

@@ -1,0 +1,56 @@
+OFRI AND ELLA
+<!DOCTYPE html>
+
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <meta charset="utf-8" />
+    <title></title>
+    <link href="style.css" rel="stylesheet" />
+</head>
+<body>
+    <div class="profile-card">
+
+    </div>
+
+    <div class="profile-stats"> 
+        <h1>Yohevet</h1>
+        <h2>Shoo Bedak</h2>
+    </div>
+
+    <button class="custom-btn">
+
+    </button>
+
+    <div class="banner">
+        <div class="text">
+            <h1>NOF YAFE</h1>
+        </div>
+    </div>
+
+    <div class="box">
+        <h1>tzahi</h1>
+    </div>
+
+    <div class="avatar">
+
+    </div>
+
+    <div class="card">
+        <div class="txt">
+            <h1>hehehe</h1>
+        </div>
+    </div>
+
+    <div class="bnr">
+        <div class="description">
+            <h1>hi</h1>
+        </div>
+    </div>
+
+    <button class="btn">
+        <div class="katoov">
+            <h1>shalom</h1>
+        </div>
+    </button>
+</body>
+</html>
